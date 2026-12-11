@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "scannedAt": "2026-12-11T00:05:33.601Z",
-  "previousScannedAt": "2026-12-04T23:46:12.537Z",
+  "scannedAt": "2026-12-11T23:49:57.898Z",
+  "previousScannedAt": "2026-12-11T00:05:33.601Z",
   "priced": false,
   "expected": 24,
   "rows": [
@@ -65,7 +65,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000018/0000320193-26-000018-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 17.568710549176803,
       "peerCount": 6,
       "screens": {
@@ -136,7 +136,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000030/0001551152-26-000030-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 3.680929093186436,
       "peerCount": 4,
       "screens": {
@@ -207,7 +207,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526295589/0001193125-26-295589-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 17.568710549176803,
       "peerCount": 6,
       "screens": {
@@ -278,7 +278,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000046/0000018230-26-000046-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": -0.786526507874874,
       "peerCount": 4,
       "screens": {
@@ -349,7 +349,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 2.757535154122781,
       "peerCount": 6,
       "screens": {
@@ -420,7 +420,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000032/0000277948-26-000032-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": -0.786526507874874,
       "peerCount": 4,
       "screens": {
@@ -491,7 +491,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000148/0000354950-26-000148-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 3.181053331069239,
       "peerCount": 4,
       "screens": {
@@ -562,7 +562,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000077/0000051143-26-000077-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 17.568710549176803,
       "peerCount": 6,
       "screens": {
@@ -633,7 +633,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000167/0000200406-26-000167-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 3.680929093186436,
       "peerCount": 4,
       "screens": {
@@ -704,7 +704,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026049922/0001628280-26-049922-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 2.757535154122781,
       "peerCount": 6,
       "screens": {
@@ -775,7 +775,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000122/0000060667-26-000122-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 3.181053331069239,
       "peerCount": 4,
       "screens": {
@@ -846,7 +846,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000073/0000063908-26-000073-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 3.181053331069239,
       "peerCount": 4,
       "screens": {
@@ -917,7 +917,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000237/0000310158-26-000237-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 3.680929093186436,
       "peerCount": 4,
       "screens": {
@@ -988,7 +988,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/0001193125-26-436122-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 17.568710549176803,
       "peerCount": 6,
       "screens": {
@@ -1059,7 +1059,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/0001045810-26-000082-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 17.568710549176803,
       "peerCount": 6,
       "screens": {
@@ -1130,7 +1130,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/0001193125-26-387905-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 17.568710549176803,
       "peerCount": 6,
       "screens": {
@@ -1201,7 +1201,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000037/0000077476-26-000037-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 2.757535154122781,
       "peerCount": 6,
       "screens": {
@@ -1272,7 +1272,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000094/0000078003-26-000094-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 3.680929093186436,
       "peerCount": 4,
       "screens": {
@@ -1343,7 +1343,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000252/0000080424-26-000252-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 2.757535154122781,
       "peerCount": 6,
       "screens": {
@@ -1414,7 +1414,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000129/0000829224-26-000129-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 3.181053331069239,
       "peerCount": 4,
       "screens": {
@@ -1485,7 +1485,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000034/0000027419-26-000034-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 2.757535154122781,
       "peerCount": 6,
       "screens": {
@@ -1556,7 +1556,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000249/0000100885-26-000249-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": -0.786526507874874,
       "peerCount": 4,
       "screens": {
@@ -1627,7 +1627,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1090727/000110465926098351/0001104659-26-098351-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": -0.786526507874874,
       "peerCount": 4,
       "screens": {
@@ -1698,7 +1698,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
         }
       ],
-      "newsCheckedAt": "2026-12-11T00:05:33.601Z",
+      "newsCheckedAt": "2026-12-11T23:49:57.898Z",
       "peerGrowth": 2.757535154122781,
       "peerCount": 6,
       "screens": {
